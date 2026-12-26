@@ -1,0 +1,3 @@
+<svg style="width: 0.95rem; height: 0.95rem; flex-shrink: 0; color: #16a34a;" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" aria-hidden="true" data-slot="icon">
+  <path stroke-linecap="round" stroke-linejoin="round" d="M9 12.75 11.25 15 15 9.75M21 12a9 9 0 1 1-18 0 9 9 0 0 1 18 0Z"/>
+</svg><?php /**PATH D:\Server\laragon\www\app_geminiai\storage\framework\views/f0f8ebf34277610498add1f900175c0c.blade.php ENDPATH**/ ?>
