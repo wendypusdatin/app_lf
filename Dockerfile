@@ -17,7 +17,8 @@ RUN install-php-extensions \
     zip \
     gd \
     bcmath \
-    opcache
+    opcache \
+    redis
 
 # Instal Composer
 COPY --from=composer:2 /usr/bin/composer /usr/bin/composer
